@@ -1,0 +1,12 @@
+/* Basic CSS for Pingu Library */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.table-responsive {
+    margin-top: 15px;
+}
+
+.badge {
+    padding: 8px 12px;
+}
