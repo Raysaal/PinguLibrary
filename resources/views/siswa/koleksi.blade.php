@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Koleksi Saya | PINGU LIB</title>
 
-    <!-- Link Panggil Bootstrap -->
+
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/bootstrap-icons/bootstrap-icons.min.css') }}">
     <link href="{{ asset('assets/fonts/plus-jakarta-sans/plus-jakarta-sans.css') }}" rel="stylesheet">
@@ -16,7 +16,7 @@
 
     <div style="display: flex; width: 100%;">
 
-        <!-- Menu Samping Kiri -->
+        
         <aside style="background-color: #ffffff; display: flex; flex-direction: column; flex-shrink: 0; padding: 1.5rem; width: 280px; height: 100vh; position: fixed; border-right: 1px solid rgba(14, 165, 233, 0.1); z-index: 1050;">
             
             <div style="display: flex; align-items: center; margin-bottom: 3rem; gap: 0.5rem;">
@@ -67,10 +67,9 @@
             </form>
         </aside>
 
-        <!-- Area Konten Utama -->
+        
         <main style="flex-grow: 1; min-height: 100vh; padding: 3rem; margin-left: 280px; width: calc(100% - 280px);">
-            
-            <!-- Bagian Header Judul -->
+          
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 45px;">
                 <div>
                     <h2 style="font-weight: 800; letter-spacing: -1.5px; margin: 0;">Buku yang Sedang Kamu Pinjam <i class="bi bi-journal-bookmark-fill" style="color: #0ea5e9;"></i></h2>
@@ -91,7 +90,7 @@
                 </div>
             </div>
 
-            <!-- Notifikasi Jika Berhasil -->
+           
             @if(session('success'))
                 <div style="background: #ecfdf5; border-radius: 20px; padding: 20px; border: 1px solid #10b981; color: #047857; margin-bottom: 40px; display: flex; align-items: center; gap: 15px; font-weight: 700;">
                     <i class="bi bi-check-circle-fill" style="font-size: 1.5rem;"></i>
@@ -99,7 +98,7 @@
                 </div>
             @endif
 
-            <!-- Susunan Daftar Buku -->
+        
             <div class="row g-4">
                 @forelse($peminjamans as $p)
                     <div class="col-md-6 col-lg-4">

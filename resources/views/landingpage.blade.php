@@ -22,7 +22,6 @@
                 <img src="{{ asset('image/Logo.png') }}" width="36" alt="Logo">
                 <span>PINGU<span style="color: #0ea5e9;">LIB</span></span>
             </a>
-            <!-- Tombol Menu Untuk HP -->
             <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navTogle">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -137,7 +136,7 @@
                         khusus untuk mempermudah peminjaman buku tanpa harus repot mengecek data secara manual.</p>
                 </div>
                 <div class="col-lg-3 text-center text-lg-start">
-                    <h6 class="fw-bold text-white mb-4" style="letter-spacing: 0.5px;">MENU CEPAT</h6>
+                    <h6 class="fw-bold text-white mb-4" style="letter-spacing: 0.5px;">MENU</h6>
                     <div class="d-flex flex-column gap-3">
                         <a href="{{ route('login') }}" class="text-secondary text-decoration-none fw-medium"
                             onmouseover="this.style.color='#0ea5e9'" onmouseout="this.style.color='#6c757d'"

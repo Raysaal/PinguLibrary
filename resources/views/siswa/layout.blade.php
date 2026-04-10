@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title') | PINGU LIB</title>
 
-    <!-- Link Panggil Bootstrap -->
+ 
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/bootstrap-icons/bootstrap-icons.min.css') }}">
 
-    <!-- Link Font Teks -->
+   
     <link href="{{ asset('assets/fonts/plus-jakarta-sans/plus-jakarta-sans.css') }}"
         rel="stylesheet">
 
@@ -21,7 +21,7 @@
 
     <div style="display: flex; width: 100%;">
 
-        <!-- Menu Samping Kiri -->
+        
         <aside style="background-color: #ffffff; display: flex; flex-direction: column; flex-shrink: 0; padding: 1.5rem; width: 280px; height: 100vh; position: fixed; border-right: 1px solid rgba(14, 165, 233, 0.1); z-index: 1050;">
             
             <div style="display: flex; align-items: center; margin-bottom: 3rem; gap: 0.5rem;">
@@ -73,7 +73,7 @@
             </form>
         </aside>
 
-        <!-- Area Konten Utama -->
+        
         <main style="flex-grow: 1; min-height: 100vh; padding: 3rem; margin-left: 280px; width: calc(100% - 280px);">
             @yield('content')
         </main>

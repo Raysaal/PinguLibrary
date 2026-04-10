@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daftar Buku | PINGU LIB</title>
 
-    <!-- Link Panggil Bootstrap -->
+    
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/bootstrap-icons/bootstrap-icons.min.css') }}">
     <link href="{{ asset('assets/fonts/plus-jakarta-sans/plus-jakarta-sans.css') }}" rel="stylesheet">
@@ -16,7 +16,7 @@
 
     <div style="display: flex; width: 100%;">
 
-        <!-- Menu Samping Kiri -->
+        <!-- Sidebar -->
         <aside style="background-color: #ffffff; display: flex; flex-direction: column; flex-shrink: 0; padding: 1.5rem; width: 280px; height: 100vh; position: fixed; border-right: 1px solid rgba(14, 165, 233, 0.1); z-index: 1050;">
             
             <div style="display: flex; align-items: center; margin-bottom: 3rem; gap: 0.5rem;">
@@ -67,7 +67,7 @@
             </form>
         </aside>
 
-        <!-- Area Konten Utama -->
+    
         <main style="flex-grow: 1; min-height: 100vh; padding: 3rem; margin-left: 280px; width: calc(100% - 280px);">
         <div class="d-flex justify-content-between align-items-center mb-5">
             <div>
@@ -99,7 +99,7 @@
             </div>
         @endif
 
-        <!-- Banner Peringatan Denda Siswa -->
+        <!-- Peringatan Denda -->
         @if($totalTerlambat > 0)
         <div class="alert shadow-sm border-0 mb-4 p-4" style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); border-radius: 25px; color: white;">
             <div class="d-flex align-items-center flex-wrap gap-4">
@@ -117,7 +117,7 @@
         </div>
         @endif
 
-        <!-- Kotak Pencarian Buku -->
+        <!-- Pencarian Buku -->
         <div class="mb-5" style="position: relative; max-width: 600px;">
             <i class="bi bi-search" style="position: absolute; left: 25px; top: 50%; transform: translateY(-50%); color: #64748b; font-size: 1.2rem;"></i>
             <input type="text" id="searchBook" class="form-control" placeholder="Cari judul buku atau penulis..."
@@ -126,7 +126,7 @@
                    onblur="this.style.borderColor='rgba(14, 165, 233, 0.2)'; this.style.boxShadow='0 15px 35px rgba(14, 165, 233, 0.05)';">
         </div>
 
-        <!-- Smart Info Card (Ketentuan Pustaka) -->
+        
         <div style="background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%); border: 1px solid rgba(14, 165, 233, 0.1); border-radius: 25px; padding: 25px; margin-bottom: 40px; display: flex; align-items: center; gap: 25px; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.05);">
             <div style="width: 60px; height: 60px; background: #ffffff; color: #0ea5e9; border-radius: 20px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 10px 20px rgba(14, 165, 233, 0.1);">
                 <i class="bi bi-info-circle-fill" style="font-size: 1.8rem;"></i>
@@ -140,7 +140,7 @@
             </div>
         </div>
 
-        <!-- Deretan Katalog Buku -->
+       
         <div class="row g-4" id="bookCatalog">
             @forelse($bukus as $b)
                 <div class="col-md-4 col-lg-3">
@@ -187,7 +187,7 @@
                     </div>
                 </div>
 
-                <!-- Jendela Detail Buku -->
+             
                 <div class="modal fade" id="modalDetail{{ $b->id_buku }}" tabindex="-1">
                     <div class="modal-dialog modal-dialog-centered modal-lg">
                         <div class="modal-content" style="border-radius: 40px; border: none; overflow: hidden; box-shadow: 0 25px 80px rgba(0,0,0,0.2);">

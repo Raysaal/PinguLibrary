@@ -6,11 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kelola Koleksi Buku | PINGU LIBRARY</title>
 
-    <!-- Link Panggil Bootstrap -->
+
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/bootstrap-icons/bootstrap-icons.min.css') }}">
-
-    <!-- Link Font Teks -->
     <link href="{{ asset('assets/fonts/plus-jakarta-sans/plus-jakarta-sans.css') }}"
         rel="stylesheet">
 </head>
@@ -18,7 +16,7 @@
 <body
     style="font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f1f5f9; color: #0f172a; margin: 0; overflow-x: hidden;">
 
-    <!-- Menu Samping Kiri -->
+    <!-- Sidebar -->
     <div
         style="width: 280px; height: 100vh; position: fixed; left: 0; top: 0; background: #ffffff; border-right: 1px solid rgba(0,0,0,0.05); padding: 30px; z-index: 1050; display: flex; flex-direction: column;">
         <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 40px; padding-left: 10px;">
@@ -70,14 +68,14 @@
         </div>
     </div>
 
-    <!-- Area Konten Utama -->
+    
     <div style="margin-left: 280px; padding: 40px; min-height: 100vh;">
         <div style="margin-bottom: 40px;">
             <h2 style="font-weight: 800; letter-spacing: -1px; margin: 0;">Kelola Koleksi Buku</h2>
             <p style="color: #64748b; margin: 0;">Atur ketersediaan dan informasi pustaka PINGULIB.</p>
         </div>
 
-        <!-- Area Tabel & Pencarian -->
+        <!-- Tabel & Pencarian -->
         <div
             style="background: white; border-radius: 35px; border: 1px solid rgba(0,0,0,0.05); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02); padding: 35px;">
             <div
@@ -333,7 +331,7 @@
         </div>
     </div>
 
-    <!-- Jendela Popup Tambah -->
+    
     <div class="modal fade" id="addBukuModal" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered modal-lg">
             <div class="modal-content"

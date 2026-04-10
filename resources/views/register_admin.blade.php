@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daftar Petugas | PINGU LIBRARY</title>
 
-    <!-- Link Panggil Bootstrap -->
+    
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/bootstrap-icons/bootstrap-icons.min.css') }}">
 
-    <!-- Link Font Teks -->
+   
     <link href="{{ asset('assets/fonts/plus-jakarta-sans/plus-jakarta-sans.css') }}"
         rel="stylesheet">
 </head>
@@ -21,7 +21,7 @@
     <div
         style="width: 100%; max-width: 1100px; background-color: #ffffff; border-radius: 40px; overflow: hidden; box-shadow: 0 40px 80px rgba(0, 0, 0, 0.05); border: 1px solid #bae6fd; display: flex;">
         <div class="row g-0 w-100">
-            <!-- Bagian Kiri Gambar -->
+            
             <div class="col-lg-5 d-none d-lg-flex"
                 style="background-color: #bae6fd; padding: 60px; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
                 <img src="{{ asset('image/Logo.png') }}" style="width:400px; margin-bottom: 20px;">
@@ -29,7 +29,6 @@
                 <p style="color: #0c4a6e; opacity: 0.8; font-weight: 600;">Daftar sebagai petugas perpustakaan untuk mengelola data buku dan siswa.</p>
             </div>
 
-            <!-- Bagian Kanan Form -->
             <div class="col-lg-7" style="padding: 60px;">
                 <div style="margin-bottom: 30px; text-align: center;">
                     <div style="margin-bottom: 15px;" class="d-lg-none">
@@ -41,7 +40,6 @@
                     <p style="color: #64748b; font-weight: 600;">Lengkapi data diri kamu (Hanya untuk Admin).</p>
                 </div>
 
-                <!-- Isian Form Mendaftar -->
                 <form action="{{ route('admin.register') }}" method="POST">
                     @csrf
 

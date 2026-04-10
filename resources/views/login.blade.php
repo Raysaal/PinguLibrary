@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Masuk | PINGU LIBRARY</title>
 
-    <!-- Link Panggil Bootstrap -->
+   
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/bootstrap-icons/bootstrap-icons.min.css') }}">
 
-    <!-- Link Font Teks -->
+    
     <link href="{{ asset('assets/fonts/plus-jakarta-sans/plus-jakarta-sans.css') }}"
         rel="stylesheet">
 </head>
@@ -21,13 +21,13 @@
     <div
         style="width: 100%; max-width: 1100px; background-color: #ffffff; border-radius: 40px; overflow: hidden; box-shadow: 0 40px 80px rgba(0, 0, 0, 0.05); border: 1px solid #bae6fd; display: flex;">
         <div class="row g-0 w-100">
-            <!-- Bagian Kiri Gambar -->
+           
             <div class="col-lg-5 d-none d-lg-flex"
                 style="background-color: #bae6fd; padding: 60px; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
                 <img src="{{ asset('image/Logo.png') }}" style="width:500px;">
             </div>
 
-            <!-- Bagian Kanan Form -->
+           
             <div class="col-lg-7" style="padding: 60px;">
                 <div style="margin-bottom: 40px; text-align: center;">
                     <div style="margin-bottom: 15px;" class="d-lg-none">
@@ -39,7 +39,7 @@
                     <p style="color: #64748b; font-weight: 600;">Silakan pilih jenis akses dan masukkan akun kamu.</p>
                 </div>
 
-                <!-- Tombol Pilih Pengguna -->
+               
                 <div
                     style="background-color: #f0f9ff; padding: 6px; border-radius: 20px; display: flex; margin-bottom: 40px;">
                     <button type="button" id="btnSiswa" onclick="switchRole('siswa')"
@@ -48,7 +48,7 @@
                         style="flex: 1; border: none; background-color: transparent; color: #64748b; padding: 14px; border-radius: 16px; font-weight: 800; font-size: 0.9rem; transition: 0.3s;">PETUGAS</button>
                 </div>
 
-                <!-- Form Login Untuk Siswa -->
+                
                 <form id="formSiswa" action="{{ route('siswa.login') }}" method="POST">
                     @csrf
                     <div style="margin-bottom: 25px;">
@@ -84,7 +84,7 @@
                         DASHBOARD</button>
                 </form>
 
-                <!-- Form Login Untuk Petugas -->
+               
                 <form id="formAdmin" action="{{ route('admin.login') }}" method="POST" style="display: none;">
                     @csrf
                     <div style="margin-bottom: 25px;">
