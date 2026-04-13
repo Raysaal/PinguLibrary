@@ -24,7 +24,7 @@ class SiswaController extends Controller
                 ->with('error', 'NIS tidak terdaftar!');
         }
 
-        
+        // CEK PASSWORD
         if (!Hash::check($request->password, $siswa->password)) {
             return back()
                 ->withInput()

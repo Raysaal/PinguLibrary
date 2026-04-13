@@ -256,9 +256,6 @@
                                                 </button>
                                             @endif
                                             
-                                            <button type="button" class="btn d-flex align-items-center justify-content-center" style="width: 55px; height: 55px; border-radius: 20px; border: 2px solid #f1f5f9; background: white; color: #64748b; transition: 0.3s;" onmouseover="this.style.borderColor='#ef4444'; this.style.color='#ef4444';" onmouseout="this.style.borderColor='#f1f5f9'; this.style.color='#64748b';" onclick="alert('Fitur koleksi belum tersedia.')" title="Koleksi Buku">
-                                                <i class="bi bi-heart fs-4"></i>
-                                            </button>
                                         </div>
                                     </div>
                                 </div>

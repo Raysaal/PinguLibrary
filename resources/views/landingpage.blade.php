@@ -157,7 +157,7 @@
                     <p class="text-secondary fw-medium m-0 mb-3"><i class="bi bi-geo-alt-fill me-2 text-info"></i> SMK
                         Negeri 4 Tangerang</p>
                     <p class="text-secondary fw-medium m-0 mb-3"><i class="bi bi-envelope-at-fill me-2 text-info"></i>
-                        info@smkn4tangerang.sch.id</p>
+                        raysaalzhara@gmail.com</p>
                     <p class="text-secondary fw-medium m-0"><i class="bi bi-telephone-fill me-2 text-info"></i> (021)
                         1234-5678</p>
                 </div>
